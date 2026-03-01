@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "userid": "USR001",
+      "username": "johndoe",
+      "password": "$2b$12$N9qo8uLOickgx2ZMRZoMyeIjZAgcg7b3XeKeUxWdeS86AGR0DwqLK",
+      "fullname": "John Doe",
+      "email": "john@example.com",
+      "registereddate": "2024-01-15",
+      "borrowedbooks": []
+    },
+    {
+      "userid": "USR002",
+      "username": "janedoe",
+      "password": "$2b$12$N9qo8uLOickgx2ZMRZoMyeIjZAgcg7b3XeKeUxWdeS86AGR0DwqLK",
+      "fullname": "Jane Doe",
+      "email": "jane@example.com",
+      "registereddate": "2024-01-20",
+      "borrowedbooks": []
+    },
+    {
+      "userid": "USR003",
+      "username": "R",
+      "password": "$2b$12$X2Y4nHB4Z1bqGjtSmxcXwurlPb2VzfUjP90sxQPprU.YVdvT4lwTm",
+      "fullname": "Arjun",
+      "email": "",
+      "registereddate": "2026-03-01",
+      "borrowedbooks": []
+    }
+  ]
+}

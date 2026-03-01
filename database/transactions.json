@@ -1,0 +1,112 @@
+{
+  "transactions": [
+    {
+      "transactionid": "TRN001",
+      "userid": "USR001",
+      "bookid": "BK00001",
+      "borrowdate": "2026-03-01",
+      "duedate": "2026-03-31",
+      "returndate": "2026-03-01",
+      "status": "returned"
+    },
+    {
+      "transactionid": "TRN002",
+      "userid": "USR003",
+      "bookid": "BK00002",
+      "borrowdate": "2026-03-01",
+      "duedate": "2026-03-31",
+      "returndate": "2026-03-01",
+      "status": "returned"
+    },
+    {
+      "transactionid": "TRN003",
+      "userid": "USR003",
+      "bookid": "BK00002",
+      "borrowdate": "2026-03-01",
+      "duedate": "2026-03-31",
+      "returndate": "2026-03-01",
+      "status": "returned"
+    },
+    {
+      "transactionid": "TRN004",
+      "userid": "USR001",
+      "bookid": "BK00001",
+      "borrowdate": "2026-03-01",
+      "duedate": "2026-03-31",
+      "returndate": null,
+      "status": "borrowed"
+    },
+    {
+      "transactionid": "TRN005",
+      "userid": "USR001",
+      "bookid": "BK00001",
+      "borrowdate": "2026-03-01",
+      "duedate": "2026-03-31",
+      "returndate": null,
+      "status": "borrowed"
+    },
+    {
+      "transactionid": "TRN006",
+      "userid": "USR001",
+      "bookid": "BK00001",
+      "borrowdate": "2026-03-01",
+      "duedate": "2026-03-31",
+      "returndate": null,
+      "status": "borrowed"
+    },
+    {
+      "transactionid": "TRN007",
+      "userid": "USR001",
+      "bookid": "BK00001",
+      "borrowdate": "2026-03-01",
+      "duedate": "2026-03-31",
+      "returndate": null,
+      "status": "borrowed"
+    },
+    {
+      "transactionid": "TRN008",
+      "userid": "USR001",
+      "bookid": "BK00001",
+      "borrowdate": "2026-03-01",
+      "duedate": "2026-03-31",
+      "returndate": null,
+      "status": "borrowed"
+    },
+    {
+      "transactionid": "TRN009",
+      "userid": "USR001",
+      "bookid": "BK00001",
+      "borrowdate": "2026-03-01",
+      "duedate": "2026-03-31",
+      "returndate": null,
+      "status": "borrowed"
+    },
+    {
+      "transactionid": "TRN010",
+      "userid": "USR003",
+      "bookid": "BK00002",
+      "borrowdate": "2026-03-01",
+      "duedate": "2026-03-31",
+      "returndate": "2026-03-01",
+      "status": "returned"
+    },
+    {
+      "transactionid": "TRN011",
+      "userid": "USR003",
+      "bookid": "BK00002",
+      "borrowdate": "2026-03-01",
+      "duedate": "2026-03-31",
+      "returndate": "2026-03-01",
+      "status": "returned"
+    },
+    {
+      "transactionid": "TRN012",
+      "userid": "USR003",
+      "bookid": "BK00002",
+      "borrowdate": "2026-03-01",
+      "duedate": "2026-03-31",
+      "returndate": "2026-03-01",
+      "status": "returned"
+    }
+  ]
+}

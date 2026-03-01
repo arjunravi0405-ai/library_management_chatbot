@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management - Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+</head>
+<body>
+    <header class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <h1>📚 Library Management System</h1>
+            </div>
+            <div class="navbar-right">
+                <span id="userName" class="user-info"></span>
+                <button id="logoutBtn" class="btn-logout">Logout</button>
+            </div>
+        </div>
+    </header>
+    
+    <div class="main-container">
+        <!-- Quick Actions Panel -->
+        <aside class="quick-actions-panel">
+            <h2>Quick Actions</h2>
+            <div class="actions-list">
+                <button class="action-btn" data-action="show-all">
+                    <span class="icon">📖</span>
+                    Show All Books
+                </button>
+                <button class="action-btn" data-action="search">
+                    <span class="icon">🔍</span>
+                    Search Books
+                </button>
+                <button class="action-btn" data-action="borrow">
+                    <span class="icon">📤</span>
+                    Borrow Book
+                </button>
+                <button class="action-btn" data-action="return">
+                    <span class="icon">📥</span>
+                    Return Book
+                </button>
+                <button class="action-btn" data-action="my-books">
+                    <span class="icon">📋</span>
+                    My Books
+                </button>
+                <button class="action-btn" data-action="status">
+                    <span class="icon">📊</span>
+                    Check Status
+                </button>
+            </div>
+        </aside>
+        
+        <!-- Chatbot Container -->
+        <main class="chatbot-container">
+            <div class="chat-header">
+                <h2>🤖 Library Assistant</h2>
+                <p class="chat-subtitle">Ask me about books, borrowing, or anything library related</p>
+            </div>
+            
+            <div id="chatMessages" class="chat-messages">
+                <div class="message bot-message">
+                    <p>👋 Hello! I'm your Library Assistant. I can help you:</p>
+                    <ul>
+                        <li>Search for books</li>
+                        <li>Check book availability</li>
+                        <li>Borrow and return books</li>
+                        <li>View your borrowed books</li>
+                    </ul>
+                    <p>What would you like to do?</p>
+                </div>
+            </div>
+            
+            <div class="chat-input-section">
+                <div class="chat-input-container">
+                    <input 
+                        type="text" 
+                        id="chatInput" 
+                        class="chat-input" 
+                        placeholder="Ask me about books"
+                        autocomplete="off">
+                    <button id="sendBtn" class="btn-send">Send</button>
+                </div>
+                <p class="chat-hint">Press Enter to send message</p>
+            </div>
+        </main>
+    </div>
+    
+    <!-- Modal for borrowing/returning books -->
+    <div id="bookModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2 id="modalTitle">Select a Book</h2>
+            <div id="booksList" class="books-list"></div>
+            <button id="modalAction" class="btn-action">Confirm</button>
+        </div>
+    </div>
+    
+    <!-- Loading spinner -->
+    <div id="loadingSpinner" class="loading-spinner" style="display: none;">
+        <div class="spinner"></div>
+    </div>
+    
+    <script src="{{ url_for('static', filename='js/home.js') }}"></script>
+</body>
+</html>
